@@ -2,7 +2,6 @@
 streamlit>=1.40
 
 # Audio input and transcription
-yt-dlp
 openai-whisper
 torch
 
@@ -23,4 +22,6 @@ fpdf2
 # Config
 python-dotenv
 
+imageio-ffmpeg
+yt-dlp[default]
 pydub
