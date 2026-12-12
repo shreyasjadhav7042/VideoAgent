@@ -23,5 +23,5 @@ fpdf2
 python-dotenv
 
 imageio-ffmpeg
-yt-dlp[default]
+yt-dlp[default,deno]
 pydub
