@@ -1,0 +1,24 @@
+# UI
+streamlit>=1.40
+
+# Audio input and transcription
+yt-dlp
+openai-whisper
+torch
+
+# LangChain (LCEL) + Google GenAI (chat + embeddings)
+langchain>=0.3
+langchain-core>=0.3
+langchain-community>=0.3
+langchain-text-splitters>=0.3
+langchain-google-genai>=2.0
+
+# RAG vector store
+chromadb>=0.5
+langchain-chroma>=0.1
+
+# Export
+fpdf2
+
+# Config
+python-dotenv
