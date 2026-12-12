@@ -22,3 +22,5 @@ fpdf2
 
 # Config
 python-dotenv
+
+pydub
