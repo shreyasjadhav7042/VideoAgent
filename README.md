@@ -56,7 +56,7 @@ RAG (Retrieval-Augmented Generation) means answers are built from the most relev
 ### Installation
 
 ```bash
-git clone https://github.com/<your-username>/VideoAgent.git
+git clone https://github.com/shreyasjadhav/VideoAgent.git
 cd VideoAgent
 python -m venv venv
 source venv/bin/activate      # Windows: venv\Scripts\activate
